@@ -8,7 +8,7 @@
     - Generator -> session ID  
 
 - Attendance page
-    - 
+    - To think about it
 
 ## VCS-GitHub:
 
