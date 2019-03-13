@@ -1,3 +1,9 @@
+## Structure
+   Website will contain register/login and then gives the user the ability to 
+   create a qr code as a host that is scanned by student/employee/etc. 
+   - We will no longer need a scanner application
+   - QR code will give a url which calls the API which leads to the back end with all the identifying information
+
 ## Website:
 
 - Login/Registration Page -> Authorization pages
