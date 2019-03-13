@@ -12,13 +12,11 @@
 
 ## VCS-GitHub:
 
-Logical structure of our source code
+The logical structure of our source code
 - BackEnd branch -> 
 - Website branch -> 
     - S3 bucket -> toCheck 
     - Readme file -> include url
-- 
-
 
 ## CI:
 - GitLab -> hosting everything 
